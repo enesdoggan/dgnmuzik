@@ -24,7 +24,7 @@ dinleButonu.addEventListener('click', () => {
 
 async function dinlemeyeBasla() {
     try {
-        const mikrofonaErisim = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const mikrofonaErisim = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
         
         sesKaydedici = new MediaRecorder(mikrofonaErisim);
         sesParcalari = [];
@@ -41,7 +41,7 @@ async function dinlemeyeBasla() {
 
         kayitSuresi = setTimeout(() => {
             dinlemeyiDurdur();
-        }, 5000);
+        }, 8000);
 
     } catch (hata) {
         console.error("Mikrofon hatası:", hata);
