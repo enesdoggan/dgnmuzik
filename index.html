@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dgnmüzik</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="ust-kisim">
+        <div class="logo-alani">
+            <div class="logo-ikon">
+                <i class="fa-solid fa-music"></i>
+            </div>
+            <h1>dgnmüzik</h1>
+        </div>
+    </header>
+
+    <main class="ana-icerik">
+        
+        <div id="durum-metni" class="durum-kutusu">
+            <h2 class="baslik-gradyan">Müziği Dinlet</h2>
+            <p class="alt-metin">Şarkıyı bulmak için mikrofona dokunun.</p>
+        </div>
+
+        <div id="dinleme-alani" class="dinleme-kapsayici">
+            <div class="dalga"></div>
+            <div class="dalga gecikme-1"></div>
+            <div class="dalga gecikme-2"></div>
+            
+            <button id="dinle-butonu" class="ana-buton">
+                <i id="buton-ikonu" class="fa-solid fa-microphone"></i>
+            </button>
+        </div>
+
+        <div id="sonuc-kutusu" class="kart-alani gizli">
+            <div class="kart">
+                <div class="kirmizi-parlama"></div>
+                
+                <img id="album-resmi" class="album-kapagi" src="" alt="Albüm Kapağı">
+                <h3 id="sarki-adi" class="sarki-baslik">Şarkı Adı</h3>
+                <p id="sanatci-adi" class="sanatci-baslik">Sanatçı</p>
+                
+                <div class="buton-grubu">
+                    <a id="youtube-linki" href="#" target="_blank" class="dinle-linki">
+                        <i class="fa-brands fa-youtube"></i> Dinle
+                    </a>
+                    <button id="sifirla-butonu" class="yenile-butonu">
+                        <i class="fa-solid fa-rotate-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="hata-kutusu" class="kart-alani gizli">
+            <div class="kart">
+                <div class="hata-ikonu">
+                    <i class="fa-solid fa-microphone-slash"></i>
+                </div>
+                <h3 class="hata-baslik">Şarkı Bulunamadı</h3>
+                <p id="hata-mesaji" class="hata-metin">Ortam çok gürültülü olabilir veya şarkı veri tabanında yok.</p>
+                
+                <button id="hata-sifirla-butonu" class="yeniden-dene-butonu">
+                    <i class="fa-solid fa-rotate-right"></i> Tekrar Dene
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
