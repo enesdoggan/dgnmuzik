@@ -41,7 +41,7 @@ async function dinlemeyeBasla() {
 
         kayitSuresi = setTimeout(() => {
             dinlemeyiDurdur();
-        }, 8000);
+        }, 5500);
 
     } catch (hata) {
         console.error("Mikrofon hatası:", hata);
